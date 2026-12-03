@@ -2,13 +2,32 @@
 layout: default
 ---
 
-## Updated on 2026.12.01
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](http://arxiv.org/abs/2612.04261)|null|
+|**2026-12-02**|**Human-centric Content-based Image Retrieval for the Visual Arts**|Nicolas Nadisic et.al.|[2612.03723](http://arxiv.org/abs/2612.03723)|null|
+|**2026-12-02**|**Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval**|Jiaxuan Li et.al.|[2612.03666](http://arxiv.org/abs/2612.03666)|null|
+|**2026-12-02**|**BrainCARVE: Visual-Semantic Knowledge-Grounded Multimodal Relational Learning for Unpaired Brain Decoding**|Wenjie Cai et.al.|[2612.03320](http://arxiv.org/abs/2612.03320)|null|
+|**2026-12-02**|**CtrlCIR: Condition-Controlled Composed Image Retrieval**|Junyeong Jang et.al.|[2612.03302](http://arxiv.org/abs/2612.03302)|null|
+|**2026-12-02**|**Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts**|Junyeong Jang et.al.|[2612.03217](http://arxiv.org/abs/2612.03217)|null|
+|**2026-12-02**|**Costs and climate impacts of community microgrids across Asia and the Pacific**|Moslem Uddin et.al.|[2612.03162](http://arxiv.org/abs/2612.03162)|null|
+|**2026-12-01**|**Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging**|Simon Lécluse et.al.|[2612.02201](http://arxiv.org/abs/2612.02201)|null|
+|**2026-12-02**|**CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search**|Minhao Sun et.al.|[2612.02042](http://arxiv.org/abs/2612.02042)|null|
+|**2026-12-01**|**Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**|Zhenyu Li et.al.|[2612.01396](http://arxiv.org/abs/2612.01396)|null|
+|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170](http://arxiv.org/abs/2612.01170)|null|
+|**2026-12-01**|**Language use on Twitter reveals a threshold in urban walkability above which sentiment rises**|Phineas Wormser et.al.|[2612.01045](http://arxiv.org/abs/2612.01045)|null|
+|**2026-12-01**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](http://arxiv.org/abs/2611.41846)|null|
+|**2026-11-30**|**ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection**|Ke Xu et.al.|[2611.41558](http://arxiv.org/abs/2611.41558)|null|
+|**2026-11-30**|**A candidate binary companion in the CQ Tau transitional disk**|Simone Antoniucci et.al.|[2611.41389](http://arxiv.org/abs/2611.41389)|null|
+|**2026-11-30**|**VeilLens: Explainable and Granular Analysis and Protection Against Visual Privacy Risks Beyond Visible Appearance**|Weihao Jin et.al.|[2611.40506](http://arxiv.org/abs/2611.40506)|null|
+|**2026-11-29**|**Modeling Preferential Store Openings and Closings with Additively Consistent Industry Interactions**|Koutarou Tamura et.al.|[2611.39218](http://arxiv.org/abs/2611.39218)|null|
+|**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084](http://arxiv.org/abs/2611.39084)|null|
+|**2026-11-28**|**Where or Who? Photographer Leakage Flips Visual Geolocation Rankings**|Yukun Jiang et.al.|[2611.38924](http://arxiv.org/abs/2611.38924)|null|
 |**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888](http://arxiv.org/abs/2611.37888)|null|
 |**2026-11-27**|**What Should EEG Be Aligned To? Brain-Grounded Visual Targets for EEG-to-Image Retrieval**|Jiahui Chai et.al.|[2611.36960](http://arxiv.org/abs/2611.36960)|null|
 |**2026-11-26**|**VGGT- $μ$ : Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151](http://arxiv.org/abs/2611.36151)|**[link](https://github.com/davnords/VGGT-Mu)**|
@@ -1339,6 +1358,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting**|Seungkwon Yang et.al.|[2612.04098](http://arxiv.org/abs/2612.04098)|null|
+|**2026-12-02**|**EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding**|Mengjiao Ma et.al.|[2612.03828](http://arxiv.org/abs/2612.03828)|null|
+|**2026-12-02**|**Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes**|Xuqian Ren et.al.|[2612.03734](http://arxiv.org/abs/2612.03734)|null|
+|**2026-12-02**|**Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models**| Akshata et.al.|[2612.03605](http://arxiv.org/abs/2612.03605)|null|
+|**2026-12-02**|**GaussLM: Real-Time 2D Gaussian Image Fitting by Learned Levenberg-Marquardt Steps on Exact Per-Gaussian Curvature**|Šimon Tibenský et.al.|[2612.03592](http://arxiv.org/abs/2612.03592)|null|
+|**2026-12-02**|**EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**|Zhenyu Liang et.al.|[2612.03496](http://arxiv.org/abs/2612.03496)|null|
+|**2026-12-02**|**SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting**|Xuan Lin et.al.|[2612.03433](http://arxiv.org/abs/2612.03433)|null|
+|**2026-12-02**|**Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement**|Ruoyu Wu et.al.|[2612.03233](http://arxiv.org/abs/2612.03233)|null|
+|**2026-12-02**|**STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification**|Sangwoon Kwak et.al.|[2612.03230](http://arxiv.org/abs/2612.03230)|null|
+|**2026-12-02**|**LoopT $^3$ : Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction**|Xujie Song et.al.|[2612.03196](http://arxiv.org/abs/2612.03196)|null|
+|**2026-12-02**|**TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering**|Teng Wang et.al.|[2612.03164](http://arxiv.org/abs/2612.03164)|null|
+|**2026-12-02**|**CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting**|Yizhao Wang et.al.|[2612.03163](http://arxiv.org/abs/2612.03163)|null|
+|**2026-12-02**|**VLA-ED: View-Level Asymmetric Environmental Change Detection via Adaptive Gaussian Splatting and Probabilistic Mask Learning**|Teng Wang et.al.|[2612.03148](http://arxiv.org/abs/2612.03148)|null|
+|**2026-12-02**|**SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain**|Aneesh Chavan et.al.|[2612.03074](http://arxiv.org/abs/2612.03074)|null|
+|**2026-12-02**|**ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis**|Shuocheng Yang et.al.|[2612.02961](http://arxiv.org/abs/2612.02961)|null|
+|**2026-12-01**|**3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging**|Shambhavi Joshi et.al.|[2612.02831](http://arxiv.org/abs/2612.02831)|null|
+|**2026-12-01**|**TePIC: Text-Driven Prototypes for Image Classification**|Magdalena Trędowicz et.al.|[2612.02791](http://arxiv.org/abs/2612.02791)|null|
+|**2026-12-01**|**Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards**|Nicole Wang et.al.|[2612.02434](http://arxiv.org/abs/2612.02434)|null|
+|**2026-12-01**|**VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image**|Boyu Wei et.al.|[2612.02267](http://arxiv.org/abs/2612.02267)|null|
+|**2026-12-02**|**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**|Tengjie Zhu et.al.|[2612.01678](http://arxiv.org/abs/2612.01678)|null|
 |**2026-11-27**|**4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids**|Florian Hahlbohm et.al.|[2611.37956](http://arxiv.org/abs/2611.37956)|null|
 |**2026-11-27**|**AnyStitch: Generative Large Parallax Image Stitching**|Zixuan Chen et.al.|[2611.37898](http://arxiv.org/abs/2611.37898)|null|
 |**2026-11-27**|**Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM**|Phuc Nguyen Xuan et.al.|[2611.37444](http://arxiv.org/abs/2611.37444)|null|
@@ -3513,6 +3552,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation**|Tianle Chen et.al.|[2612.03708](http://arxiv.org/abs/2612.03708)|null|
+|**2026-12-02**|**STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification**|Zishen Wang et.al.|[2612.03675](http://arxiv.org/abs/2612.03675)|null|
+|**2026-12-02**|**PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving**|Zhuding Liang et.al.|[2612.03194](http://arxiv.org/abs/2612.03194)|null|
+|**2026-12-02**|**CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models**|Kensuke Nakamura et.al.|[2612.03058](http://arxiv.org/abs/2612.03058)|null|
+|**2026-12-02**|**ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis**|Shuocheng Yang et.al.|[2612.02961](http://arxiv.org/abs/2612.02961)|null|
+|**2026-12-01**|**Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving**|Milan Ganai et.al.|[2612.02720](http://arxiv.org/abs/2612.02720)|null|
+|**2026-12-01**|**Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning**|Kasun Eranda Wijethilake et.al.|[2612.02523](http://arxiv.org/abs/2612.02523)|null|
+|**2026-12-01**|**FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation**|Tianwei Shen et.al.|[2612.02196](http://arxiv.org/abs/2612.02196)|null|
+|**2026-12-01**|**Can Policy Structure Compensate for Simplified Training Environments in Autonomous Driving?**|Simon Idoko et.al.|[2612.02001](http://arxiv.org/abs/2612.02001)|null|
+|**2026-12-01**|**Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs**|Haibo Hu et.al.|[2612.01806](http://arxiv.org/abs/2612.01806)|null|
+|**2026-12-01**|**AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling**|Jianqiang Xiao et.al.|[2612.01672](http://arxiv.org/abs/2612.01672)|null|
+|**2026-12-01**|**DriveEL: Learning to Drive from Experience**|Yuehao Song et.al.|[2612.01252](http://arxiv.org/abs/2612.01252)|null|
+|**2026-12-01**|**Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation**|Sung-Hyun Kim et.al.|[2612.01195](http://arxiv.org/abs/2612.01195)|null|
+|**2026-12-01**|**Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks**|Aref Ghoreishee et.al.|[2612.00943](http://arxiv.org/abs/2612.00943)|null|
+|**2026-12-01**|**Detect Then Refine: Image-Derived Geometry for LiDAR Map Updating**|Chad Lin et.al.|[2612.00927](http://arxiv.org/abs/2612.00927)|null|
+|**2026-12-01**|**EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning**|Kanglin Ning et.al.|[2612.00716](http://arxiv.org/abs/2612.00716)|null|
+|**2026-11-30**|**StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems**|Jiarui Li et.al.|[2612.00358](http://arxiv.org/abs/2612.00358)|null|
+|**2026-11-30**|**Large Language and Vision-Language Models as World Models: A Survey**|Azmine Toushik Wasi et.al.|[2612.00190](http://arxiv.org/abs/2612.00190)|null|
+|**2026-11-30**|**Face in the Beam: Exposing and Quantifying Identity Leakage from Automotive LiDAR Scans**|Fengxu Yang et.al.|[2611.41205](http://arxiv.org/abs/2611.41205)|null|
+|**2026-11-30**|**GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models**|Pinhan Fu et.al.|[2611.40897](http://arxiv.org/abs/2611.40897)|null|
 |**2026-11-27**|**GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction**|Leonardo Vinkestijn et.al.|[2611.37512](http://arxiv.org/abs/2611.37512)|null|
 |**2026-11-27**|**Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception**|Bing Li et.al.|[2611.37251](http://arxiv.org/abs/2611.37251)|null|
 |**2026-11-27**|**KROMA: Knowledge-Retaining Online Multimodal Adaptation for 3D Object Detection in Changing Driving Conditions**|Ye Tian et.al.|[2611.37227](http://arxiv.org/abs/2611.37227)|null|
@@ -5964,6 +6023,20 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**State-space modeling and Bayesian inference for pulsar timing data with CARMA processes**|Hippolyte Quelquejay Leclere et.al.|[2612.04153](http://arxiv.org/abs/2612.04153)|null|
+|**2026-12-02**|**Low-Variance Importance Sampling for Discretely Observed Stochastic Differential Equations**|Karl Hammar et.al.|[2612.04057](http://arxiv.org/abs/2612.04057)|null|
+|**2026-12-02**|**From Scan to Scale: Rethinking State-Space Models for Vision**|Yejun Jung et.al.|[2612.03931](http://arxiv.org/abs/2612.03931)|null|
+|**2026-12-02**|**WD-Mamba: A W-Mamba Diffusion Model for Enhancing Image Synthesis**|Lakshmikar Reddy Polamreddy et.al.|[2612.03254](http://arxiv.org/abs/2612.03254)|null|
+|**2026-12-01**|**Language as a First-Class Citizen in Multimodal Representation Learning**|Yipeng Sun et.al.|[2612.02712](http://arxiv.org/abs/2612.02712)|null|
+|**2026-12-01**|**AD-EnKF with Adaptive Inflation for Data-Driven State Estimation**|Jordan Ramassamy et.al.|[2612.01935](http://arxiv.org/abs/2612.01935)|null|
+|**2026-12-01**|**Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models**|Masahiro Ogawa et.al.|[2612.01487](http://arxiv.org/abs/2612.01487)|null|
+|**2026-11-30**|**Retrofitting Multi-Agent Systems for Harsh Communication Environments via Latent Dynamics Prediction**|Jingzhi Hu et.al.|[2611.41454](http://arxiv.org/abs/2611.41454)|null|
+|**2026-11-30**|**Large Powers of Ginibre Matrices: Singular-Value Statistics via Eigenvalue Traces**|Mariia Seleznova et.al.|[2611.41087](http://arxiv.org/abs/2611.41087)|null|
+|**2026-11-29**|**Explainability-Guided History Distillation for Efficient Sequential Recommendation**|Akash Pandey et.al.|[2611.40045](http://arxiv.org/abs/2611.40045)|null|
+|**2026-11-29**|**Outlier-Robust Variational Bayesian Smoothing with Decoupled Hierarchical Likelihoods**|Arslan Majal et.al.|[2611.39887](http://arxiv.org/abs/2611.39887)|null|
+|**2026-11-29**|**Interval Bound Propagation over Unbounded Contexts: When the Abstract Domain Matches the Recurrence**|Peng Xie et.al.|[2611.39810](http://arxiv.org/abs/2611.39810)|null|
+|**2026-11-29**|**State-Space Modeling of X-Ray Spectral Component Variations in a Black Hole Binary**|Tomoki Omama et.al.|[2611.39437](http://arxiv.org/abs/2611.39437)|null|
+|**2026-11-28**|**Direct access attention: associative recall at a fraction of the compute of softmax, linear attention and state-space models**|Simon Dennis et.al.|[2611.38402](http://arxiv.org/abs/2611.38402)|null|
 |**2026-11-27**|**The Role of Recurrent Memory in Event-Based Vision**|Xiao Xiang et.al.|[2611.37880](http://arxiv.org/abs/2611.37880)|null|
 |**2026-11-27**|**Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI**|Chou Mo et.al.|[2611.37871](http://arxiv.org/abs/2611.37871)|null|
 |**2026-11-27**|**LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening**|Halid A. Kadi et.al.|[2611.37632](http://arxiv.org/abs/2611.37632)|null|
