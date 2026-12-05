@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
@@ -3568,11 +3568,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|**[link](https://github.com/AFARI-Research/LoopDrive)**|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
 |**2026-12-03**|**A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge**|Walter Iran Amador Valenzuela et.al.|[2612.06035](http://arxiv.org/abs/2612.06035)|null|
 |**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007](http://arxiv.org/abs/2612.06007)|null|
 |**2026-12-03**|**DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs**|Qianlong Yang et.al.|[2612.05634](http://arxiv.org/abs/2612.05634)|null|
-|**2026-12-03**|**Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams**|Hugo Schmutz et.al.|[2612.05567](http://arxiv.org/abs/2612.05567)|**[link](https://github.com/HugoSchmutz/OAT)**|
+|**2026-12-03**|**Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams**|Hugo Schmutz et.al.|[2612.05567](http://arxiv.org/abs/2612.05567)|null|
 |**2026-12-03**|**MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting**|The Hiep Nguyen et.al.|[2612.05465](http://arxiv.org/abs/2612.05465)|null|
 |**2026-12-03**|**UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving**|Yuxiang Yang et.al.|[2612.05416](http://arxiv.org/abs/2612.05416)|null|
 |**2026-12-03**|**StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting**|Ye Wu et.al.|[2612.05243](http://arxiv.org/abs/2612.05243)|null|
