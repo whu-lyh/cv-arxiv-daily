@@ -350,7 +350,7 @@ layout: default
 |**2026-06-18**|**Multimodal Concept Bottleneck Models**|Tongqing Shi et.al.|[2606.19882](http://arxiv.org/abs/2606.19882)|**[link](https://github.com/YangYY-Liu/MMCBM)**|
 |**2026-06-18**|**Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval**|Nguyen Cao Hoang et.al.|[2606.19684](http://arxiv.org/abs/2606.19684)|null|
 |**2026-06-17**|**Show, Don't Ask: Generative Visual Disambiguation for Composed Image Retrieval with Turn-Valid Coverage**|Amsisan Tran et.al.|[2606.18992](http://arxiv.org/abs/2606.18992)|null|
-|**2026-06-17**|**LARE: Low-Attention Region Encoding for Text-Image Retrieval**|Abdulmalik Alquwayfili et.al.|[2606.18885](http://arxiv.org/abs/2606.18885)|null|
+|**2026-06-17**|**LARE: Low-Attention Region Encoding for Text-Image Retrieval**|Abdulmalik Alquwayfili et.al.|[2606.18885](http://arxiv.org/abs/2606.18885)|**[link](https://github.com/aalquwayfili/LARE)**|
 |**2026-06-16**|**A Survey on Data-Driven Models for Soil Moisture Regression and Classification**|Ilektra Tsimpidi et.al.|[2606.18316](http://arxiv.org/abs/2606.18316)|null|
 |**2026-06-14**|**VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI**|Zinan Liu et.al.|[2606.15898](http://arxiv.org/abs/2606.15898)|null|
 |**2026-06-13**|**Beyond Scalar Distances: Semantic Attribute Gradients from Frozen MLLMs for Visual Embeddings**|Shubhang Bhatnagar et.al.|[2606.15134](http://arxiv.org/abs/2606.15134)|null|
@@ -867,7 +867,7 @@ layout: default
 |**2025-11-24**|**Zero-shot segmentation of skin tumors in whole-slide images with vision-language foundation models**|Santiago Moreno et.al.|[2511.18978](http://arxiv.org/abs/2511.18978)|null|
 |**2025-11-24**|**MagicWorld: Interactive Geometry-driven Video World Exploration**|Guangyuan Li et.al.|[2511.18886](http://arxiv.org/abs/2511.18886)|null|
 |**2025-11-24**|**Personalized Federated Segmentation with Shared Feature Aggregation and Boundary-Focused Calibration**|Ishmam Tashdeed et.al.|[2511.18847](http://arxiv.org/abs/2511.18847)|null|
-|**2025-11-24**|**SupLID: Geometrical Guidance for Out-of-Distribution Detection in Semantic Segmentation**|Nimeshika Udayangani et.al.|[2511.18816](http://arxiv.org/abs/2511.18816)|null|
+|**2025-11-24**|**SupLID: Geometrical Guidance for Out-of-Distribution Detection in Semantic Segmentation**|Nimeshika Udayangani et.al.|[2511.18816](http://arxiv.org/abs/2511.18816)|**[link](https://github.com/hdnugit/SupLID)**|
 |**2025-11-23**|**AIA-UltraNeRF:Acoustic-Impedance-Aware Neural Radiance Field with Hash Encodings for Robotic Ultrasound Reconstruction and Localization**|Shuai Zhang et.al.|[2511.18293](http://arxiv.org/abs/2511.18293)|null|
 |**2025-11-23**|**SwiftVGGT: A Scalable Visual Geometry Grounded Transformer for Large-Scale Scenes**|Jungho Lee et.al.|[2511.18290](http://arxiv.org/abs/2511.18290)|**[link](https://github.com/Jho-Yonsei/SwiftVGGT)**|
 |**2025-11-22**|**Bias Is a Subspace, Not a Coordinate: A Geometric Rethinking of Post-hoc Debiasing in Vision-Language Models**|Dachuan Zhao et.al.|[2511.18123](http://arxiv.org/abs/2511.18123)|null|
@@ -1307,13 +1307,13 @@ layout: default
 |**2025-11-14**|**FreDFT: Frequency Domain Fusion Transformer for Visible-Infrared Object Detection**|Wencong Wu et.al.|[2511.10046](http://arxiv.org/abs/2511.10046)|**[link](https://github.com/WenCongWu/FreDFT)**|
 |**2025-11-12**|**BronchOpt : Vision-Based Pose Optimization with Fine-Tuned Foundation Models for Accurate Bronchoscopy Navigation**|Hongchao Shu et.al.|[2511.09443](http://arxiv.org/abs/2511.09443)|null|
 |**2025-11-12**|**xHAP: Cross-Modal Attention for Haptic Feedback Estimation in the Tactile Internet**|Georgios Kokkinis et.al.|[2511.09137](http://arxiv.org/abs/2511.09137)|null|
-|**2025-11-11**|**Multi-modal Deepfake Detection and Localization with FPN-Transformer**|Chende Zheng et.al.|[2511.08031](http://arxiv.org/abs/2511.08031)|null|
+|**2025-11-11**|**Multi-modal Deepfake Detection and Localization with FPN-Transformer**|Chende Zheng et.al.|[2511.08031](http://arxiv.org/abs/2511.08031)|**[link](https://github.com/Zig-HS/MM-DDL)**|
 |**2025-11-11**|**Cross Modal Fine-grained Alignment via Granularity-aware and Region-uncertain Modeling**|Jiale Liu et.al.|[2511.07710](http://arxiv.org/abs/2511.07710)|**[link](https://github.com/H3IIoWorld/GRM)**|
 |**2025-11-10**|**Mono3DVG-EnSD: Enhanced Spatial-aware and Dimension-decoupled Text Encoding for Monocular 3D Visual Grounding**|Yuzhen Li et.al.|[2511.06908](http://arxiv.org/abs/2511.06908)|null|
 |**2025-11-10**|**Semi-distributed Cross-modal Air-Ground Relative Localization**|Weining Lu et.al.|[2511.06749](http://arxiv.org/abs/2511.06749)|null|
 |**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|Tzu-Jung Lin et.al.|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
 |**2025-11-04**|**C3-Diff: Super-resolving Spatial Transcriptomics via Cross-modal Cross-content Contrastive Diffusion Modelling**|Xiaofei Wang et.al.|[2511.05571](http://arxiv.org/abs/2511.05571)|null|
-|**2025-11-06**|**DINOv2 Driven Gait Representation Learning for Video-Based Visible-Infrared Person Re-identification**|Yujie Yang et.al.|[2511.04281](http://arxiv.org/abs/2511.04281)|null|
+|**2025-11-06**|**DINOv2 Driven Gait Representation Learning for Video-Based Visible-Infrared Person Re-identification**|Yujie Yang et.al.|[2511.04281](http://arxiv.org/abs/2511.04281)|**[link](https://github.com/yyj-001/DinoGRL)**|
 |**2025-11-06**|**CaRF: Enhancing Multi-View Consistency in Referring 3D Gaussian Splatting Segmentation**|Yuwen Tao et.al.|[2511.03992](http://arxiv.org/abs/2511.03992)|null|
 |**2025-11-04**|**Object Detection as an Optional Basis: A Graph Matching Network for Cross-View UAV Localization**|Tao Liu et.al.|[2511.02489](http://arxiv.org/abs/2511.02489)|null|
 |**2025-11-03**|**3EED: Ground Everything Everywhere in 3D**|Rong Li et.al.|[2511.01755](http://arxiv.org/abs/2511.01755)|null|
@@ -1388,7 +1388,7 @@ layout: default
 |**2026-12-02**|**U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting**|Seungkwon Yang et.al.|[2612.04098](http://arxiv.org/abs/2612.04098)|null|
 |**2026-12-02**|**EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding**|Mengjiao Ma et.al.|[2612.03828](http://arxiv.org/abs/2612.03828)|null|
 |**2026-12-02**|**Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes**|Xuqian Ren et.al.|[2612.03734](http://arxiv.org/abs/2612.03734)|null|
-|**2026-12-02**|**Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models**| Akshata et.al.|[2612.03605](http://arxiv.org/abs/2612.03605)|null|
+|**2026-12-02**|**Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models**|Akshata et.al.|[2612.03605](http://arxiv.org/abs/2612.03605)|null|
 |**2026-12-02**|**GaussLM: Real-Time 2D Gaussian Image Fitting by Learned Levenberg-Marquardt Steps on Exact Per-Gaussian Curvature**|Šimon Tibenský et.al.|[2612.03592](http://arxiv.org/abs/2612.03592)|null|
 |**2026-12-02**|**EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**|Zhenyu Liang et.al.|[2612.03496](http://arxiv.org/abs/2612.03496)|null|
 |**2026-12-02**|**SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting**|Xuan Lin et.al.|[2612.03433](http://arxiv.org/abs/2612.03433)|null|
@@ -1626,7 +1626,7 @@ layout: default
 |**2026-10-19**|**SplatXR: A Toolkit for Multi-Layered Extended Reality via On-Headset 3D Gaussian Splatting**|Cyrus Vachha et.al.|[2610.26338](http://arxiv.org/abs/2610.26338)|null|
 |**2026-10-19**|**Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention**|Lejia Ye et.al.|[2610.25887](http://arxiv.org/abs/2610.25887)|null|
 |**2026-10-19**|**RxGS: Relightable Gaussian Stylization via BRDF Decomposition**|Wanrong Hong et.al.|[2610.25681](http://arxiv.org/abs/2610.25681)|null|
-|**2026-10-18**|**MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting for Driving Scenes**|Yifei Wang et.al.|[2610.25345](http://arxiv.org/abs/2610.25345)|null|
+|**2026-10-18**|**MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting for Driving Scenes**|Yifei Wang et.al.|[2610.25345](http://arxiv.org/abs/2610.25345)|**[link](https://github.com/yfwang0824/MCSplat)**|
 |**2026-10-18**|**GOFusion: Real-Time Gaussian-Occupancy Submap Fusion for Fisher-Informed Autonomous Robot Navigation**|Boxin Bu et.al.|[2610.25261](http://arxiv.org/abs/2610.25261)|null|
 |**2026-10-18**|**Localization and Neural Splatting on the Edge: An FPGA Scene Memory for Robots**|Que Haohua et.al.|[2610.25068](http://arxiv.org/abs/2610.25068)|null|
 |**2026-10-18**|**FineSplat: Fine Patches, Local Groups, Detailed Splats**|Hyebin Kim et.al.|[2610.25011](http://arxiv.org/abs/2610.25011)|null|
@@ -3128,7 +3128,7 @@ layout: default
 |**2025-11-30**|**Smol-GS: Compact Representations for Abstract 3D Gaussian Splatting**|Haishan Wang et.al.|[2512.00850](http://arxiv.org/abs/2512.00850)|null|
 |**2025-11-30**|**PolarGS: Polarimetric Cues for Ambiguity-Free Gaussian Splatting with Accurate Geometry Recovery**|Bo Guo et.al.|[2512.00794](http://arxiv.org/abs/2512.00794)|null|
 |**2025-11-30**|**Multi-GRPO: Multi-Group Advantage Estimation for Text-to-Image Generation with Tree-Based Trajectories and Multiple Rewards**|Qiang Lyu et.al.|[2512.00743](http://arxiv.org/abs/2512.00743)|null|
-|**2025-11-30**|**Dynamic-eDiTor: Training-Free Text-Driven 4D Scene Editing with Multimodal Diffusion Transformer**|Dong In Lee et.al.|[2512.00677](http://arxiv.org/abs/2512.00677)|null|
+|**2025-11-30**|**Dynamic-eDiTor: Training-Free Text-Driven 4D Scene Editing with Multimodal Diffusion Transformer**|Dong In Lee et.al.|[2512.00677](http://arxiv.org/abs/2512.00677)|**[link](https://github.com/kuai-lab/cvpr26_Dynamic-eDiTor)**|
 |**2025-11-29**|**Asset-Driven Sematic Reconstruction of Dynamic Scene with Multi-Human-Object Interactions**|Sandika Biswas et.al.|[2512.00547](http://arxiv.org/abs/2512.00547)|null|
 |**2025-11-29**|**Cross-Temporal 3D Gaussian Splatting for Sparse-View Guided Scene Update**|Zeyuan An et.al.|[2512.00534](http://arxiv.org/abs/2512.00534)|**[link](https://github.com/ZeyuanAn/CrossTemporal3DGS)**|
 |**2025-11-29**|**SplatFont3D: Structure-Aware Text-to-3D Artistic Font Generation with Part-Level Style Control**|Ji Gan et.al.|[2512.00413](http://arxiv.org/abs/2512.00413)|null|
@@ -4430,7 +4430,7 @@ layout: default
 |**2026-06-19**|**FAST: A Framework for Aligned Sampling and Training in Parallel Reinforcement Learning for Autonomous Driving**|Bonan Wang et.al.|[2606.21587](http://arxiv.org/abs/2606.21587)|null|
 |**2026-06-19**|**A Stitch in Time Saves Nine: Preserving Policy Compatibility Under Perception Updates in End-to-End Autonomous Driving**|Yueyuan Li et.al.|[2606.21509](http://arxiv.org/abs/2606.21509)|null|
 |**2026-06-19**|**Reference-Free, Long-Horizon Trajectory Optimization for Aggressive Autonomous Driving in Milliseconds**|Prayag Sharma et.al.|[2606.21486](http://arxiv.org/abs/2606.21486)|null|
-|**2026-06-19**|**Non-line-of-sight imaging with arbitrary relay surface geometries via 3D Gaussian Transient Rendering**|Yi Wang et.al.|[2606.21270](http://arxiv.org/abs/2606.21270)|null|
+|**2026-06-19**|**Non-line-of-sight imaging with arbitrary relay surface geometries via 3D Gaussian Transient Rendering**|Yi Wang et.al.|[2606.21270](http://arxiv.org/abs/2606.21270)|**[link](https://github.com/YWnlos/nlos-3d-gtr)**|
 |**2026-06-19**|**BadDreamer: Transferable Backdoor Attacks against Video World Models for Autonomous Driving**|Zhe Shuai et.al.|[2606.21172](http://arxiv.org/abs/2606.21172)|null|
 |**2026-06-18**|**Robusto-2: Benchmarking Humans & VLMs for Autonomous Driving in Lima & New York City**|Adrian Cespedes et.al.|[2606.20980](http://arxiv.org/abs/2606.20980)|null|
 |**2026-06-18**|**Mind the Privileged-to-Camera Gap: Actor-Centric Sidecar Supervision for Camera-First Open-Loop Waypoint Prediction**|Feeza Khan Khanzada et.al.|[2606.20772](http://arxiv.org/abs/2606.20772)|null|
@@ -6452,15 +6452,15 @@ layout: default
 |**2026-06-30**|**RCL-Mamba: A Dual-domain State Space Model for Measurement-oriented Image Restoration in Rotational Sparse-View Scanning Computed Laminography**|Xuyang Duan et.al.|[2606.31353](http://arxiv.org/abs/2606.31353)|null|
 |**2026-06-30**|**A Bayesian Filtering Approach for Learning Lagrangian Dynamics from Noisy Measurements**|Kundan Kumar et.al.|[2606.31137](http://arxiv.org/abs/2606.31137)|null|
 |**2026-06-29**|**MuonSSM: Orthogonalizing State Space Models for Sequence Modeling**|Thai-Khanh Nguyen et.al.|[2606.30461](http://arxiv.org/abs/2606.30461)|null|
-|**2026-06-29**|**Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation**|Yulin Zhou et.al.|[2606.30318](http://arxiv.org/abs/2606.30318)|null|
+|**2026-06-29**|**Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation**|Yulin Zhou et.al.|[2606.30318](http://arxiv.org/abs/2606.30318)|**[link](https://github.com/yulinzhouZYL/Chronos)**|
 |**2026-06-29**|**SUMO: Segment and Track Any Motion with Nonlinear State Space Models**|Kexin Tian et.al.|[2606.29861](http://arxiv.org/abs/2606.29861)|null|
 |**2026-06-26**|**Improvement of Robot's Simultaneous Localization and Mapping Using an Effective Transformation to Achieve Linear Model**|Seyed Farzad Bahreinian et.al.|[2606.28475](http://arxiv.org/abs/2606.28475)|null|
 |**2026-06-26**|**Higher-Order Fourier Neural Operator: Explicit Mode Mixer for Nonlinear PDEs**|Alex Colagrande et.al.|[2606.28122](http://arxiv.org/abs/2606.28122)|null|
-|**2026-06-26**|**MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation**|Jun-Sang Yoo et.al.|[2606.27718](http://arxiv.org/abs/2606.27718)|null|
+|**2026-06-26**|**MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation**|Jun-Sang Yoo et.al.|[2606.27718](http://arxiv.org/abs/2606.27718)|**[link](https://github.com/junsang7777/MASS)**|
 |**2026-06-25**|**Liquid Fusion of Heterogeneous Representations Towards General Salient Object Detection**|Ke Chen et.al.|[2606.26849](http://arxiv.org/abs/2606.26849)|null|
 |**2026-06-25**|**Data-driven inference of Hopf normal form representations from oscillatory time series**|Shinsuke Koyama et.al.|[2606.26847](http://arxiv.org/abs/2606.26847)|null|
 |**2026-06-24**|**A probabilistic framework for online test-time adaptation**|Daniel Corrales et.al.|[2606.26457](http://arxiv.org/abs/2606.26457)|null|
-|**2026-06-24**|**SSM Adapters via Hankel Reduced-order Modeling: Injection Site Determines Task Suitability in Long-Context Fine-Tuning**|Omanshu Thapliyal et.al.|[2606.26290](http://arxiv.org/abs/2606.26290)|null|
+|**2026-06-24**|**SSM Adapters via Hankel Reduced-order Modeling: Injection Site Determines Task Suitability in Long-Context Fine-Tuning**|Omanshu Thapliyal et.al.|[2606.26290](http://arxiv.org/abs/2606.26290)|**[link](https://github.com/omanshuthapliyal/HRM-adapter)**|
 |**2026-06-24**|**A multi-task spatiotemporal deep neural network for predicting penetration depth and morphology in laser welding**|Sen Li et.al.|[2606.26260](http://arxiv.org/abs/2606.26260)|null|
 |**2026-06-24**|**Lifelong In-Context Learning with Transformers Requires Parametric Forms of Attention**|Luke McDermott et.al.|[2606.25342](http://arxiv.org/abs/2606.25342)|null|
 |**2026-06-24**|**State Space Models Meet Remote Sensing: A Survey**|Qinzhe Yang et.al.|[2606.25329](http://arxiv.org/abs/2606.25329)|null|
@@ -7376,11 +7376,11 @@ layout: default
 |**2025-09-19**|**Mamba-2 audio captioning: design space exploration and analysis**|Taehan Lee et.al.|[2509.15680](http://arxiv.org/abs/2509.15680)|null|
 |**2025-09-19**|**De-crackling Virtual Analog Controls with Asymptotically Stable Recurrent Neural Networks**|Valtteri Kallinen et.al.|[2509.15622](http://arxiv.org/abs/2509.15622)|null|
 |**2025-09-19**|**DC-Mamba: Bi-temporal deformable alignment and scale-sparse enhancement for remote sensing change detection**|Min Sun et.al.|[2509.15563](http://arxiv.org/abs/2509.15563)|null|
-|**2025-09-17**|**Classification Filtering**|Ilker Bayram et.al.|[2509.13975](http://arxiv.org/abs/2509.13975)|null|
+|**2025-09-17**|**Classification Filtering**|Ilker Bayram et.al.|[2509.13975](http://arxiv.org/abs/2509.13975)|**[link](https://github.com/raoyongming/GFNet)**|
 |**2025-09-17**|**Pre-Manipulation Alignment Prediction with Parallel Deep State-Space and Transformer Models**|Motonari Kambara et.al.|[2509.13839](http://arxiv.org/abs/2509.13839)|null|
 |**2025-09-17**|**CETUS: Causal Event-Driven Temporal Modeling With Unified Variable-Rate Scheduling**|Hanfang Liang et.al.|[2509.13784](http://arxiv.org/abs/2509.13784)|null|
-|**2025-09-17**|**State Space Models over Directed Graphs**|Junzhi She et.al.|[2509.13735](http://arxiv.org/abs/2509.13735)|null|
-|**2025-09-16**|**Multivariate Low-Rank State-Space Model with SPDE Approach for High-Dimensional Data**|Jacopo Rodeschini et.al.|[2509.12825](http://arxiv.org/abs/2509.12825)|null|
+|**2025-09-17**|**State Space Models over Directed Graphs**|Junzhi She et.al.|[2509.13735](http://arxiv.org/abs/2509.13735)|**[link](https://github.com/jettbrains/-L-)**|
+|**2025-09-16**|**Multivariate Low-Rank State-Space Model with SPDE Approach for High-Dimensional Data**|Jacopo Rodeschini et.al.|[2509.12825](http://arxiv.org/abs/2509.12825)|**[link](https://github.com/jacopoRodeschini/Low_Rank_State_Space_Model)**|
 |**2025-09-15**|**U-Mamba2: Scaling State Space Models for Dental Anatomy Segmentation in CBCT**|Zhi Qin Tan et.al.|[2509.12069](http://arxiv.org/abs/2509.12069)|null|
 |**2025-09-15**|**AvatarSync: Rethinking Talking-Head Animation through Autoregressive Perspective**|Yuchen Deng et.al.|[2509.12052](http://arxiv.org/abs/2509.12052)|null|
 |**2025-09-15**|**Joint-octamamba:an octa joint segmentation network based on feature enhanced mamba**|Chuang Liu et.al.|[2509.11649](http://arxiv.org/abs/2509.11649)|null|
