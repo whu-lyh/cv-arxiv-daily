@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Zero-Shot Brain-to-Image Retrieval**|Ester Riccardi et.al.|[2612.07192](http://arxiv.org/abs/2612.07192)|null|
+|**2026-12-04**|**GeoGuard: A Cue-Aware Feedback-Driven Agent for Image Location Privacy**|Haoyang Xu et.al.|[2612.06708](http://arxiv.org/abs/2612.06708)|null|
 |**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](http://arxiv.org/abs/2612.05662)|null|
 |**2026-12-03**|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son et.al.|[2612.04982](http://arxiv.org/abs/2612.04982)|null|
 |**2026-12-03**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](http://arxiv.org/abs/2612.04261)|**[link](https://github.com/tum-vision/OrthoSLAM)**|
@@ -1360,6 +1362,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze**|Xiangwei Shi et.al.|[2612.07516](http://arxiv.org/abs/2612.07516)|null|
+|**2026-12-04**|**GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback**|Minh-Quan Viet Bui et.al.|[2612.07225](http://arxiv.org/abs/2612.07225)|null|
+|**2026-12-04**|**3D gaussian splatting in construction - fundamentals and applications**|Niels Bartels et.al.|[2612.07166](http://arxiv.org/abs/2612.07166)|null|
+|**2026-12-04**|**A natural language interface for urban 3DGS scene representations using large language models**|Benjamin Kahl et.al.|[2612.07126](http://arxiv.org/abs/2612.07126)|null|
+|**2026-12-04**|**EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination**|Tianchen Deng et.al.|[2612.06921](http://arxiv.org/abs/2612.06921)|null|
+|**2026-12-04**|**Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam**|Dawoon Jeong et.al.|[2612.06914](http://arxiv.org/abs/2612.06914)|null|
+|**2026-12-04**|**StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference**|Haiyan Sun et.al.|[2612.06891](http://arxiv.org/abs/2612.06891)|null|
+|**2026-12-03**|**Chaos Gaussian splatting for forecasting high-dimensional chaotic maps**|Daniel Ortiz Valete et.al.|[2612.06645](http://arxiv.org/abs/2612.06645)|null|
+|**2026-12-03**|**GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting**|Shogo Sato et.al.|[2612.06543](http://arxiv.org/abs/2612.06543)|null|
 |**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|null|
 |**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Jiahui Fan et.al.|[2612.06237](http://arxiv.org/abs/2612.06237)|null|
 |**2026-12-03**|**KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization**|Wenlei Yang et.al.|[2612.05821](http://arxiv.org/abs/2612.05821)|null|
@@ -3568,6 +3579,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Beyond Pixels: Grounding Video World Models with State-Centric Information**|Alyx Liao et.al.|[2612.07837](http://arxiv.org/abs/2612.07837)|null|
+|**2026-12-04**|**LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving**|Alessandro Marinai et.al.|[2612.07716](http://arxiv.org/abs/2612.07716)|null|
+|**2026-12-04**|**Multi-Evidence Attention for Autonomous Driving Planners**|Lechen Hu et.al.|[2612.07348](http://arxiv.org/abs/2612.07348)|null|
+|**2026-12-04**|**CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving**|Jianxun Cui et.al.|[2612.07204](http://arxiv.org/abs/2612.07204)|null|
+|**2026-12-04**|**NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving**|Jungho Kim et.al.|[2612.07032](http://arxiv.org/abs/2612.07032)|null|
+|**2026-12-04**|**PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association**|Chi-Shiang Gau et.al.|[2612.06674](http://arxiv.org/abs/2612.06674)|null|
+|**2026-12-03**|**CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving**|Konstantin Kirchheim et.al.|[2612.06583](http://arxiv.org/abs/2612.06583)|null|
 |**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
 |**2026-12-03**|**A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge**|Walter Iran Amador Valenzuela et.al.|[2612.06035](http://arxiv.org/abs/2612.06035)|null|
 |**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007](http://arxiv.org/abs/2612.06007)|null|
@@ -3577,7 +3595,7 @@ layout: default
 |**2026-12-03**|**UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving**|Yuxiang Yang et.al.|[2612.05416](http://arxiv.org/abs/2612.05416)|null|
 |**2026-12-03**|**StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting**|Ye Wu et.al.|[2612.05243](http://arxiv.org/abs/2612.05243)|null|
 |**2026-12-03**|**GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving**|Rui Song et.al.|[2612.05215](http://arxiv.org/abs/2612.05215)|null|
-|**2026-12-03**|**Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching**|Jianxun Cui et.al.|[2612.05187](http://arxiv.org/abs/2612.05187)|null|
+|**2026-12-04**|**Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching**|Jianxun Cui et.al.|[2612.05187](http://arxiv.org/abs/2612.05187)|null|
 |**2026-12-03**|**R $^3$ -Seg: Relate, Refine, and Retrospect for Open-Vocabulary Road-Scene Segmentation**|Dianyu Yin et.al.|[2612.05079](http://arxiv.org/abs/2612.05079)|null|
 |**2026-12-03**|**CAMEO: Context-Aware Multimodal End-to-End Optimal Control**|Tianyu Zhou et.al.|[2612.05069](http://arxiv.org/abs/2612.05069)|null|
 |**2026-12-03**|**Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving**|Zhenyu Li et.al.|[2612.05038](http://arxiv.org/abs/2612.05038)|null|
@@ -6053,6 +6071,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Flow Equivariant State Space Model**|Chengrong Ye et.al.|[2612.07622](http://arxiv.org/abs/2612.07622)|**[link](https://github.com/ycr-sjtu05/Flow-Equivariant-State-Space-Model)**|
+|**2026-12-04**|**Breakpoint detection in state-space models**|Kathrine By Larsen et.al.|[2612.07424](http://arxiv.org/abs/2612.07424)|null|
 |**2026-12-03**|**Design and Evaluation of Mamba Inference on a Programmable CGLA**|Takuto Ando et.al.|[2612.05664](http://arxiv.org/abs/2612.05664)|null|
 |**2026-12-03**|**ICE: One Input Corrector for Many Frozen Models Across Unseen Domains**|Xintao Pang et.al.|[2612.05649](http://arxiv.org/abs/2612.05649)|null|
 |**2026-12-03**|**CAMSR: Content-Aware State Space Model for Lightweight Image Super-Resolution**|Xiaoyan Lei et.al.|[2612.04965](http://arxiv.org/abs/2612.04965)|null|
