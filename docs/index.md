@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
@@ -6071,7 +6071,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-04**|**Flow Equivariant State Space Model**|Chengrong Ye et.al.|[2612.07622](http://arxiv.org/abs/2612.07622)|**[link](https://github.com/ycr-sjtu05/Flow-Equivariant-State-Space-Model)**|
+|**2026-12-04**|**Flow Equivariant State Space Model**|Chengrong Ye et.al.|[2612.07622](http://arxiv.org/abs/2612.07622)|null|
 |**2026-12-04**|**Breakpoint detection in state-space models**|Kathrine By Larsen et.al.|[2612.07424](http://arxiv.org/abs/2612.07424)|null|
 |**2026-12-03**|**Design and Evaluation of Mamba Inference on a Programmable CGLA**|Takuto Ando et.al.|[2612.05664](http://arxiv.org/abs/2612.05664)|null|
 |**2026-12-03**|**ICE: One Input Corrector for Many Frozen Models Across Unseen Domains**|Xintao Pang et.al.|[2612.05649](http://arxiv.org/abs/2612.05649)|null|
