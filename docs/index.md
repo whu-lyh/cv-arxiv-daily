@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
@@ -3117,7 +3117,7 @@ layout: default
 |**2025-12-07**|**RDSplat: Robust Watermarking Against Diffusion Editing for 3D Gaussian Splatting**|Longjie Zhao et.al.|[2512.06774](http://arxiv.org/abs/2512.06774)|null|
 |**2025-12-07**|**EMGauss: Continuous Slice-to-3D Reconstruction via Dynamic Gaussian Modeling in Volume Electron Microscopy**|Yumeng He et.al.|[2512.06684](http://arxiv.org/abs/2512.06684)|null|
 |**2025-12-06**|**AGORA: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars**|Ramazan Fazylov et.al.|[2512.06438](http://arxiv.org/abs/2512.06438)|null|
-|**2025-12-06**|**TriaGS: Differentiable Triangulation-Guided Geometric Consistency for 3D Gaussian Splatting**|Quan Tran et.al.|[2512.06269](http://arxiv.org/abs/2512.06269)|null|
+|**2025-12-06**|**TriaGS: Differentiable Triangulation-Guided Geometric Consistency for 3D Gaussian Splatting**|Quan Tran et.al.|[2512.06269](http://arxiv.org/abs/2512.06269)|**[link](https://github.com/cogniboticslab/triags)**|
 |**2025-12-05**|**Tracking-Guided 4D Generation: Foundation-Tracker Motion Priors for 3D Model Animation**|Su Sun et.al.|[2512.06158](http://arxiv.org/abs/2512.06158)|null|
 |**2025-12-05**|**Synset Signset Germany: a Synthetic Dataset for German Traffic Sign Recognition**|Anne Sielemann et.al.|[2512.05936](http://arxiv.org/abs/2512.05936)|null|
 |**2025-12-05**|**Physically-Based Simulation of Automotive LiDAR**|L. Dudzik et.al.|[2512.05932](http://arxiv.org/abs/2512.05932)|null|
@@ -4107,7 +4107,7 @@ layout: default
 |**2026-09-17**|**BA-TRACE: Boundary-Aware Trace Reconstruction for Scenario-Based Evaluation of Mixed AUTOSAR Adaptive and ROS 2 Vehicular Embedded Systems**|Shunsuke Ito et.al.|[2609.19699](http://arxiv.org/abs/2609.19699)|null|
 |**2026-09-17**|**VAST: V2X/Dynamic Map-Aware Autonomous Driving Systems Validation Toolchain**|Shunsuke Ito et.al.|[2609.19681](http://arxiv.org/abs/2609.19681)|null|
 |**2026-09-16**|**WZPlanner: Safe End-to-End Path Planning for Autonomous Driving in Work Zones**|Nishad Sahu et.al.|[2609.19393](http://arxiv.org/abs/2609.19393)|null|
-|**2026-09-16**|**Open-vocabulary 3D object detection with promptable segmentation**|Ömer Faruk Deniz et.al.|[2609.19358](http://arxiv.org/abs/2609.19358)|null|
+|**2026-09-16**|**Open-vocabulary 3D object detection with promptable segmentation**|Ömer Faruk Deniz et.al.|[2609.19358](http://arxiv.org/abs/2609.19358)|**[link](https://github.com/Individualized-Production/spatial-semantic-perception)**|
 |**2026-09-16**|**4D Radar Perception Algorithms for Autonomous Driving: A Review**|Xumin Wu et.al.|[2609.19216](http://arxiv.org/abs/2609.19216)|null|
 |**2026-09-16**|**GNN-Accelerated Mixed-Integer Dual MPC for Interactive Driving**|Yidan Zhu et.al.|[2609.18679](http://arxiv.org/abs/2609.18679)|null|
 |**2026-09-16**|**FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory**|Kemal Oksuz et.al.|[2609.18623](http://arxiv.org/abs/2609.18623)|null|
@@ -6361,7 +6361,7 @@ layout: default
 |**2026-09-25**|**Quantizing Looped Transformers: Feedback Exposure and Calibration Blindness**|Nux Li et.al.|[2609.30820](http://arxiv.org/abs/2609.30820)|null|
 |**2026-09-24**|**Selective state space model for photon energy estimation in microwave kinetic inductance detectors**|Benjamin A. Mazin et.al.|[2609.30382](http://arxiv.org/abs/2609.30382)|null|
 |**2026-09-24**|**Coupled State-Space Modelling, Control, and Policy Distillation for Hybrid Rigid-Pneumatic Manipulators**|Alan Royce Gabriel Samuel et.al.|[2609.29424](http://arxiv.org/abs/2609.29424)|null|
-|**2026-09-24**|**Gaussian Process Modeling of Time Series**|Genshiro Kitagawa et.al.|[2609.29297](http://arxiv.org/abs/2609.29297)|null|
+|**2026-09-24**|**Gaussian Process Modeling of Time Series**|Genshiro Kitagawa et.al.|[2609.29297](http://arxiv.org/abs/2609.29297)|**[link](https://github.com/kenflat2/Nonlinear-Regression)**|
 |**2026-09-23**|**Token Clustering and Semantic Sequence Mamba for Hyperspectral Image Classification**|Yimin Zhu et.al.|[2609.28580](http://arxiv.org/abs/2609.28580)|null|
 |**2026-09-23**|**CereVLA: Cerebellum-Inspired Consequence-Aware Residual Governance for Efficient Vision-Language-Action Execution**|Shuai Zeng et.al.|[2609.27468](http://arxiv.org/abs/2609.27468)|null|
 |**2026-09-23**|**Mamba-Family State-Space Model Kernels on a Programmable CGLA**|Takuto Ando et.al.|[2609.27437](http://arxiv.org/abs/2609.27437)|null|
