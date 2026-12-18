@@ -2,20 +2,27 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation**|Kilichbek Haydarov et.al.|[2612.28754](http://arxiv.org/abs/2612.28754)|null|
+|**2026-12-17**|**Few-Shot Transductive Retrieval for Robust MRI Quality Checks**|Krisztian Koos et.al.|[2612.28566](http://arxiv.org/abs/2612.28566)|null|
+|**2026-12-17**|**Autonomous Aerial Man-Overboard Search Operations**|Dimosthenis Angelis et.al.|[2612.28444](http://arxiv.org/abs/2612.28444)|null|
+|**2026-12-17**|**CloudCLIP: Leveraging Point Clouds for Geolocalization of Images**|Noah Oberweis et.al.|[2612.28410](http://arxiv.org/abs/2612.28410)|null|
+|**2026-12-17**|**Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval**|Jaime Delgado Saa et.al.|[2612.28299](http://arxiv.org/abs/2612.28299)|null|
+|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172](http://arxiv.org/abs/2612.28172)|null|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|null|
 |**2026-12-16**|**InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance**|Dong Han et.al.|[2612.27171](http://arxiv.org/abs/2612.27171)|null|
 |**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890](http://arxiv.org/abs/2612.26890)|null|
 |**2026-12-16**|**GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents**|Hongling Pan et.al.|[2612.26261](http://arxiv.org/abs/2612.26261)|null|
-|**2026-12-15**|**A foundation model of visual brain activity across modalities and species**|Dongyang Li et.al.|[2612.24909](http://arxiv.org/abs/2612.24909)|**[link](https://github.com/NeuroPlato/NeuroPlato)**|
+|**2026-12-15**|**A foundation model of visual brain activity across modalities and species**|Dongyang Li et.al.|[2612.24909](http://arxiv.org/abs/2612.24909)|null|
 |**2026-12-15**|**Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization**|Evania Cheng et.al.|[2612.24630](http://arxiv.org/abs/2612.24630)|null|
 |**2026-12-15**|**Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models**|Fan Xu et.al.|[2612.24609](http://arxiv.org/abs/2612.24609)|null|
-|**2026-12-15**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](http://arxiv.org/abs/2612.23898)|null|
+|**2026-12-16**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](http://arxiv.org/abs/2612.23898)|null|
 |**2026-12-14**|**ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces**|Patrick Poirson et.al.|[2612.22649](http://arxiv.org/abs/2612.22649)|null|
 |**2026-12-14**|**Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction**|Corrado Chiatante et.al.|[2612.22104](http://arxiv.org/abs/2612.22104)|null|
 |**2026-12-14**|**Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution**|Panagiotis Kontopoulos et.al.|[2612.22019](http://arxiv.org/abs/2612.22019)|null|
@@ -1390,6 +1397,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](http://arxiv.org/abs/2612.29009)|null|
+|**2026-12-17**|**Graft: Scaling Gaussian Splatting Training through Gradient Factorization**|Sungju Kim et.al.|[2612.28181](http://arxiv.org/abs/2612.28181)|null|
+|**2026-12-17**|**Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting**|Prathap Selvakumar et.al.|[2612.27750](http://arxiv.org/abs/2612.27750)|null|
+|**2026-12-17**|**Pantin: Predicting 3D Articulations From Continuous Representations**|Louis Martinez et.al.|[2612.27679](http://arxiv.org/abs/2612.27679)|null|
+|**2026-12-16**|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee et.al.|[2612.27441](http://arxiv.org/abs/2612.27441)|null|
+|**2026-12-16**|**Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression**|Dae Yeol Lee et.al.|[2612.27421](http://arxiv.org/abs/2612.27421)|null|
+|**2026-12-16**|**MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds**|Qi Zhu et.al.|[2612.27264](http://arxiv.org/abs/2612.27264)|null|
 |**2026-12-16**|**GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging**|Utkarsh Verma et.al.|[2612.27041](http://arxiv.org/abs/2612.27041)|null|
 |**2026-12-16**|**Ω-GS: Learned Directional Culling for 3D Gaussian Splatting**|Ziqi Li et.al.|[2612.26984](http://arxiv.org/abs/2612.26984)|null|
 |**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
@@ -3681,6 +3695,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies**|Shuhong Zheng et.al.|[2612.29367](http://arxiv.org/abs/2612.29367)|null|
+|**2026-12-17**|**Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving**|Yuxiao Chen et.al.|[2612.29249](http://arxiv.org/abs/2612.29249)|null|
+|**2026-12-17**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983](http://arxiv.org/abs/2612.28983)|null|
+|**2026-12-17**|**Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking**|Theo Zimmermann et.al.|[2612.28607](http://arxiv.org/abs/2612.28607)|null|
+|**2026-12-17**|**GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving**|Jinlong Wang et.al.|[2612.28461](http://arxiv.org/abs/2612.28461)|null|
+|**2026-12-17**|**Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving**|Daniel Jost et.al.|[2612.28405](http://arxiv.org/abs/2612.28405)|null|
+|**2026-12-17**|**UniPLM: Unified Physical Language Model for Autonomous Driving**|Weixuan Qiao et.al.|[2612.28074](http://arxiv.org/abs/2612.28074)|null|
+|**2026-12-16**|**FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving**|Mona Mirzaie et.al.|[2612.27577](http://arxiv.org/abs/2612.27577)|null|
 |**2026-12-16**|**Sampling-Based Motion Replanning for End-to-End Autonomous Driving**|Yuhong Jiang et.al.|[2612.26754](http://arxiv.org/abs/2612.26754)|null|
 |**2026-12-15**|**A Benchmark of Knowing Unknown Things in Multi-Modal Sensor Streams**|Natalie Grabowsky et.al.|[2612.25570](http://arxiv.org/abs/2612.25570)|null|
 |**2026-12-15**|**FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications**|Cedric Le Gentil et.al.|[2612.24759](http://arxiv.org/abs/2612.24759)|null|
@@ -3690,7 +3712,7 @@ layout: default
 |**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279](http://arxiv.org/abs/2612.24279)|null|
 |**2026-12-15**|**DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception**|Junhyung Kim et.al.|[2612.24207](http://arxiv.org/abs/2612.24207)|null|
 |**2026-12-15**|**Cross-Vehicle Benchmarking of Lateral Path-Tracking Controllers for Autonomous Driving: Tracking Accuracy, Steering Oscillation, and Computational Feasibility**|Le Yuan et.al.|[2612.24035](http://arxiv.org/abs/2612.24035)|null|
-|**2026-12-15**|**Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization**|Chanyong Heo et.al.|[2612.23883](http://arxiv.org/abs/2612.23883)|null|
+|**2026-12-17**|**Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization**|Chanyong Heo et.al.|[2612.23883](http://arxiv.org/abs/2612.23883)|null|
 |**2026-12-15**|**Open Perception Error Models for Connected and Autonomous Driving**|Luca Lusvarghi et.al.|[2612.23484](http://arxiv.org/abs/2612.23484)|null|
 |**2026-12-14**|**Distributional Safety for Autonomous Driving via Neural Control Barrier Functions**|Gilbert Bahati et.al.|[2612.23407](http://arxiv.org/abs/2612.23407)|null|
 |**2026-12-14**|**Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving**|Zhijie Qiao et.al.|[2612.23374](http://arxiv.org/abs/2612.23374)|null|
@@ -6238,6 +6260,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Decentralized Software-based EMT Stability Enhancement for Power-electronics-rich Microgrids**|Yuan Liu et.al.|[2612.28620](http://arxiv.org/abs/2612.28620)|null|
+|**2026-12-17**|**A Lightweight Model with Structured Actuation Memory for Full-Centerline Prediction of a Tendon-Driven Continuum Robot**|Merium Fazal Abbasi et.al.|[2612.27980](http://arxiv.org/abs/2612.27980)|null|
+|**2026-12-17**|**NOMUS-preview, A Neural Operator Model for Universal Simulation**|E. W. et.al.|[2612.27896](http://arxiv.org/abs/2612.27896)|null|
 |**2026-12-16**|**AquaMamba: Physics-Guided Residual Learning for Underwater Image Enhancement**|Shivarth Rai et.al.|[2612.26991](http://arxiv.org/abs/2612.26991)|null|
 |**2026-12-16**|**CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling**|Ah-Yeong Jeong et.al.|[2612.26484](http://arxiv.org/abs/2612.26484)|null|
 |**2026-12-16**|**Quantum HiPPO State-Space Memory via Schrödingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits**|Amin Ebrahimi et.al.|[2612.26402](http://arxiv.org/abs/2612.26402)|null|
@@ -6245,7 +6270,7 @@ layout: default
 |**2026-12-16**|**TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans**|Anubhav Pandey et.al.|[2612.26164](http://arxiv.org/abs/2612.26164)|null|
 |**2026-12-16**|**ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations**|Nima Hadidi et.al.|[2612.25692](http://arxiv.org/abs/2612.25692)|null|
 |**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](http://arxiv.org/abs/2612.25117)|null|
-|**2026-12-15**|**Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective**|Tianyi Shi et.al.|[2612.24951](http://arxiv.org/abs/2612.24951)|null|
+|**2026-12-17**|**Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective**|Tianyi Shi et.al.|[2612.24951](http://arxiv.org/abs/2612.24951)|null|
 |**2026-12-15**|**Generalised Autoregressive Gamma Processes**|Federico Bassetti et.al.|[2612.24323](http://arxiv.org/abs/2612.24323)|null|
 |**2026-12-15**|**From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models**|Kexuan Zhang et.al.|[2612.24319](http://arxiv.org/abs/2612.24319)|null|
 |**2026-12-16**|**Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking**|KyungSoo Kim et.al.|[2612.24270](http://arxiv.org/abs/2612.24270)|null|
