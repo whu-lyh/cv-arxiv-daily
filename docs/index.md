@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.27
+## Updated on 2026.12.28
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
@@ -1875,7 +1875,7 @@ layout: default
 |**2026-10-09**|**CompactSplat: Spatially Adaptive Gaussian Distribution for Feedforward Scene Reconstruction**|Bing He et.al.|[2610.13177](http://arxiv.org/abs/2610.13177)|null|
 |**2026-10-09**|**Measurable Semantic 3D Gaussian Splatting with Joint Region and Depth Supervision for Interactive Building Inspection**|Yi Zhang et.al.|[2610.13143](http://arxiv.org/abs/2610.13143)|null|
 |**2026-10-08**|**Domain Adaptation of SAM 2.1 for Building-Component Segmentation in Image-Based 3D Reconstruction**|Ehsan Agha Ebrahimi et.al.|[2610.12786](http://arxiv.org/abs/2610.12786)|null|
-|**2026-10-08**|**OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs**|You-Zhe Xie et.al.|[2610.12461](http://arxiv.org/abs/2610.12461)|null|
+|**2026-10-08**|**OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs**|You-Zhe Xie et.al.|[2610.12461](http://arxiv.org/abs/2610.12461)|**[link](https://github.com/youzhe0305/OuroWorld)**|
 |**2026-10-08**|**LVS: Local View Synthesis from Relative Camera Pose by Reusing Previous Views**|Qizhou Huo et.al.|[2610.12127](http://arxiv.org/abs/2610.12127)|null|
 |**2026-10-08**|**2DGS-Planner: Rasterization-based Path Planning in 2D Gaussian Splatting Map**|Jiwon Park et.al.|[2610.11752](http://arxiv.org/abs/2610.11752)|null|
 |**2026-10-08**|**PAM-ToD: Plug-and-Play Appearance Modeling for Cross-Time-of-Day 3D Gaussian Splatting**|Kota Shimomura et.al.|[2610.11572](http://arxiv.org/abs/2610.11572)|null|
@@ -1886,7 +1886,7 @@ layout: default
 |**2026-10-08**|**Gaussian Density Splatting Network**|Miao Shang et.al.|[2610.10396](http://arxiv.org/abs/2610.10396)|**[link](https://github.com/infinite0522/GDSNet-Gaussian-Density-Splatting-Network)**|
 |**2026-10-07**|**DeltaSplat: Iterative Gaussian Refinement for Pose-Free Feed-Forward 3D Gaussian Splatting**|Chanung Park et.al.|[2610.09853](http://arxiv.org/abs/2610.09853)|null|
 |**2026-10-07**|**TileSkipper: Region-Adaptive Tile Pruning for 3D Gaussian Splatting**|Jingxing Li et.al.|[2610.09343](http://arxiv.org/abs/2610.09343)|null|
-|**2026-10-06**|**SPLATIFY: Reproduce, Discover, Innovate! From Papers and Ideas to Trainable 3DGS Code**|Seemandhar Jain et.al.|[2610.09116](http://arxiv.org/abs/2610.09116)|null|
+|**2026-10-06**|**SPLATIFY: Reproduce, Discover, Innovate! From Papers and Ideas to Trainable 3DGS Code**|Seemandhar Jain et.al.|[2610.09116](http://arxiv.org/abs/2610.09116)|**[link](https://github.com/seemandhar/splatify)**|
 |**2026-10-06**|**Post-Training Semantic Lifting for 3D Gaussian Splatting: Separating Detector, Lifting and Representation Error**|Iván Verdugo Guerra et.al.|[2610.08756](http://arxiv.org/abs/2610.08756)|null|
 |**2026-10-06**|**DensiTok: Making Feed-Forward 3D Gaussian Splatting See More Views Than It Is Given**|Minhyeok Lee et.al.|[2610.07958](http://arxiv.org/abs/2610.07958)|**[link](https://github.com/Hydragon516/DensiTok)**|
 |**2026-10-06**|**UltraDiff: Differentiable Ray Tracing in Ultrasound for Shape Optimization**|Felix Duelmer et.al.|[2610.07941](http://arxiv.org/abs/2610.07941)|**[link](https://github.com/Felixduelmer/ultradiff)**|
@@ -3794,10 +3794,10 @@ layout: default
 |**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|null|
 |**2026-12-21**|**Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models**|Huiwen Yang et.al.|[2612.36025](http://arxiv.org/abs/2612.36025)|null|
 |**2026-12-21**|**RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs**|Bimal Thapa Magar et.al.|[2612.35707](http://arxiv.org/abs/2612.35707)|null|
-|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513](http://arxiv.org/abs/2612.35513)|null|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513](http://arxiv.org/abs/2612.35513)|**[link](https://github.com/driving-lrm/driving-lrm.github.io)**|
 |**2026-12-21**|**RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines**|Hossein Maghsoumi et.al.|[2612.35290](http://arxiv.org/abs/2612.35290)|null|
 |**2026-12-21**|**AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving**|Jiwei Yang et.al.|[2612.34776](http://arxiv.org/abs/2612.34776)|null|
-|**2026-12-21**|**Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions**|Daniel Feijoo et.al.|[2612.34399](http://arxiv.org/abs/2612.34399)|null|
+|**2026-12-21**|**Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions**|Daniel Feijoo et.al.|[2612.34399](http://arxiv.org/abs/2612.34399)|**[link](https://github.com/cidautai/MEIGA)**|
 |**2026-12-21**|**Runtime Test Adequacy for ML-Enabled Systems in Test-Based Behavior Vector Spaces**|Eunho Cho et.al.|[2612.34104](http://arxiv.org/abs/2612.34104)|null|
 |**2026-12-21**|**Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving**|Zhiguo Zhao et.al.|[2612.34088](http://arxiv.org/abs/2612.34088)|null|
 |**2026-12-20**|**Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection**|Junhao Xu et.al.|[2612.33297](http://arxiv.org/abs/2612.33297)|null|
@@ -4045,7 +4045,7 @@ layout: default
 |**2026-11-10**|**Route-Time Conflict Maps for Cooperative End-to-End Autonomous Driving**|Haohua Que et.al.|[2611.13494](http://arxiv.org/abs/2611.13494)|null|
 |**2026-11-06**|**URL-Sim: Unified and Regulated LiDAR Simulation for High-Fidelity Reconstruction of Dynamic Driving Scenes**|Kefei Qian et.al.|[2611.12932](http://arxiv.org/abs/2611.12932)|null|
 |**2026-11-09**|**AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA**|Yuguang Yang et.al.|[2611.12382](http://arxiv.org/abs/2611.12382)|null|
-|**2026-11-09**|**Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs**|Junha Ryu et.al.|[2611.12319](http://arxiv.org/abs/2611.12319)|null|
+|**2026-11-09**|**Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs**|Junha Ryu et.al.|[2611.12319](http://arxiv.org/abs/2611.12319)|**[link](https://github.com/junharyu/lachesis)**|
 |**2026-11-09**|**DeltaForge: A Post-hoc Mixture-of-Experts VLA for Multi-Domain Autonomous Driving**|Bingzhang Wang et.al.|[2611.11856](http://arxiv.org/abs/2611.11856)|null|
 |**2026-11-08**|**DriveFoundry: Co-Evolving Data and Model for Efficient Closed-Loop Iteration in Autonomous Driving**|Ziyang Yao et.al.|[2611.11532](http://arxiv.org/abs/2611.11532)|null|
 |**2026-11-08**|**Breaking survivorship bias in driving world models**|Zihao Sheng et.al.|[2611.11516](http://arxiv.org/abs/2611.11516)|null|
@@ -6482,7 +6482,7 @@ layout: default
 |**2026-11-17**|**BiMa-ECGSR: reconstructing the 12-lead ECG from reduced lead sets with bidirectional state-space models**|Ugo Lomoio et.al.|[2611.23345](http://arxiv.org/abs/2611.23345)|null|
 |**2026-11-17**|**Online Inference for Dynamic Categorical Regression**|Lorenzo Rimella et.al.|[2611.22533](http://arxiv.org/abs/2611.22533)|null|
 |**2026-11-17**|**FM-Mamba: An Efficient Native 2D Selective State Space Model with Stability-Aware Discretization**|Shengyuan Hu et.al.|[2611.22061](http://arxiv.org/abs/2611.22061)|null|
-|**2026-11-16**|**A Log-Timescale Perturbation Bound for Selective State Space Models at Every Sequence Length**|Jack Humphries et.al.|[2611.21952](http://arxiv.org/abs/2611.21952)|null|
+|**2026-11-16**|**A Log-Timescale Perturbation Bound for Selective State Space Models at Every Sequence Length**|Jack Humphries et.al.|[2611.21952](http://arxiv.org/abs/2611.21952)|**[link](https://github.com/jackdoesjava/mamba-v-lob)**|
 |**2026-11-16**|**Digital Twin Enabled Talkative Power Conversion**|Peter A. Hoeher et.al.|[2611.21204](http://arxiv.org/abs/2611.21204)|null|
 |**2026-11-16**|**Certified, Not Explained: Exact Token Erasure in Gated Vision State Space Models**|Sadia Parveen et.al.|[2611.20897](http://arxiv.org/abs/2611.20897)|null|
 |**2026-11-16**|**Integrated GPU Core for Mamba-3**|Shiva Raja et.al.|[2611.20409](http://arxiv.org/abs/2611.20409)|null|
@@ -7076,14 +7076,14 @@ layout: default
 |**2026-03-26**|**Lightweight GenAI for Network Traffic Synthesis: Fidelity, Augmentation, and Classification**|Giampaolo Bovenzi et.al.|[2603.25507](http://arxiv.org/abs/2603.25507)|null|
 |**2026-03-26**|**Towards Controllable Low-Light Image Enhancement: A Continuous Multi-illumination Dataset and Efficient State Space Framework**|Hongru Han et.al.|[2603.25296](http://arxiv.org/abs/2603.25296)|null|
 |**2026-03-26**|**Vision Hopfield Memory Networks**|Jianfeng Wang et.al.|[2603.25157](http://arxiv.org/abs/2603.25157)|null|
-|**2026-03-26**|**RS-SSM: Refining Forgotten Specifics in State Space Model for Video Semantic Segmentation**|Kai Zhu et.al.|[2603.24295](http://arxiv.org/abs/2603.24295)|null|
+|**2026-03-26**|**RS-SSM: Refining Forgotten Specifics in State Space Model for Video Semantic Segmentation**|Kai Zhu et.al.|[2603.24295](http://arxiv.org/abs/2603.24295)|**[link](https://github.com/zhoujiahuan1991/CVPR2026-RS-SSM)**|
 |**2026-03-25**|**S $^{3}$ G: Stock State Space Graph for Enhanced Stock Trend Prediction**|Yao Lu et.al.|[2603.24236](http://arxiv.org/abs/2603.24236)|null|
 |**2026-03-25**|**State-space fading memory**|Gustave Bainier et.al.|[2603.23814](http://arxiv.org/abs/2603.23814)|null|
 |**2026-03-24**|**The Diminishing Returns of Early-Exit Decoding in Modern LLMs**|Rui Wei et.al.|[2603.23701](http://arxiv.org/abs/2603.23701)|null|
 |**2026-03-24**|**Markov State--Space Modeling and Channel Characterization for DNA-Based Molecular Communication**|Ruifeng Zheng et.al.|[2603.23394](http://arxiv.org/abs/2603.23394)|null|
 |**2026-03-24**|**Mamba-driven MRI-to-CT Synthesis for MRI-only Radiotherapy Planning**|Konstantinos Barmpounakis et.al.|[2603.23295](http://arxiv.org/abs/2603.23295)|null|
 |**2026-03-23**|**Functional Component Ablation Reveals Specialization Patterns in Hybrid Language Model Architectures**|Hector Borobia et.al.|[2603.22473](http://arxiv.org/abs/2603.22473)|null|
-|**2026-03-20**|**Graph Signal Processing Meets Mamba2: Adaptive Filter Bank via Delta Modulation**|Yehjin Shin et.al.|[2603.22333](http://arxiv.org/abs/2603.22333)|null|
+|**2026-03-20**|**Graph Signal Processing Meets Mamba2: Adaptive Filter Bank via Delta Modulation**|Yehjin Shin et.al.|[2603.22333](http://arxiv.org/abs/2603.22333)|**[link](https://github.com/yehjin-shin/HADES)**|
 |**2026-03-23**|**Multi-View Deformable Convolution Meets Visual Mamba for Coronary Artery Segmentation**|Xiaochan Yuan et.al.|[2603.21829](http://arxiv.org/abs/2603.21829)|null|
 |**2026-03-20**|**MFil-Mamba: Multi-Filter Scanning for Spatial Redundancy-Aware Visual State Space Models**|Puskal Khadka et.al.|[2603.20074](http://arxiv.org/abs/2603.20074)|**[link](https://github.com/puskal-khadka/MFil-Mamba)**|
 |**2026-03-20**|**Grid-following and Grid-forming Switching Control for Grid-connected Inverters Considering Small-signal Security Region**|Qiping Lai et.al.|[2603.19618](http://arxiv.org/abs/2603.19618)|null|
