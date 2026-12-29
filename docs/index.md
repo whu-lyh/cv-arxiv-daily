@@ -2,13 +2,20 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval**|Yihang Zou et.al.|[2612.45107](http://arxiv.org/abs/2612.45107)|null|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997](http://arxiv.org/abs/2612.44997)|null|
+|**2026-12-27**|**Rule-Faithful Schema Filling for Subject-Aware Distractor Localization**|Cao-Tri Nguyen et.al.|[2612.43666](http://arxiv.org/abs/2612.43666)|null|
+|**2026-12-23**|**Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia**|Lighton Phiri et.al.|[2612.43206](http://arxiv.org/abs/2612.43206)|null|
+|**2026-12-26**|**CARL: Learning Calibratable EEG Representations for Cross-Subject EEG-to-Image Retrieval**|Lukun Wu et.al.|[2612.42712](http://arxiv.org/abs/2612.42712)|null|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|null|
+|**2026-12-24**|**AGE: Aggregating Generations as Evidence for Composed Image Retrieval**|Yizheng Huang et.al.|[2612.41543](http://arxiv.org/abs/2612.41543)|null|
 |**2026-12-24**|**Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network**|J. L. Chau et.al.|[2612.41069](http://arxiv.org/abs/2612.41069)|null|
 |**2026-12-23**|**When Combining Sources Improves Estimation but Hurts Retrieval**|Anuar Aimoldin et.al.|[2612.39071](http://arxiv.org/abs/2612.39071)|null|
 |**2026-12-23**|**Repair Inference after Representation-Alignment Failure**|Qunjie Huang et.al.|[2612.38591](http://arxiv.org/abs/2612.38591)|null|
@@ -1201,6 +1208,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features**|Simone Ferrari et.al.|[2612.43654](http://arxiv.org/abs/2612.43654)|null|
 |**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948](http://arxiv.org/abs/2612.29948)|null|
 |**2026-11-16**|**OrthoMark: Place Recognition with Point-Anchored Orthographic Height Mark**|Haichuan Li et.al.|[2611.20570](http://arxiv.org/abs/2611.20570)|null|
 |**2026-12-10**|**SCAR: Spatial Consistency-Aware Reranking of Localization Hypotheses for Text-to-Point-Cloud Localization**|Shuhan Dong et.al.|[2611.18240](http://arxiv.org/abs/2611.18240)|null|
@@ -1317,6 +1325,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles**|Alex Saraev et.al.|[2612.45350](http://arxiv.org/abs/2612.45350)|null|
 |**2026-09-17**|**AVTrace: Diagnosing Audio-Visual Temporal Reasoning in Omni Models**|Longyin Zhang et.al.|[2609.19991](http://arxiv.org/abs/2609.19991)|null|
 |**2026-06-25**|**DeLux: Cross-Modal Local Artifact Restoration in Video Using Neuromorphic Data**|Bartosz Stachowiak et.al.|[2606.27576](http://arxiv.org/abs/2606.27576)|null|
 |**2026-06-25**|**Modeling Local, Global, and Cross-Modal Context in Multimodal 3D MRI**|Minh Duc Do et.al.|[2606.26894](http://arxiv.org/abs/2606.26894)|null|
@@ -1419,6 +1428,23 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Vinayak Gupta et.al.|[2612.45341](http://arxiv.org/abs/2612.45341)|null|
+|**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
+|**2026-12-28**|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Luis Denninger et.al.|[2612.45159](http://arxiv.org/abs/2612.45159)|null|
+|**2026-12-28**|**SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting**|Junyi Zhang et.al.|[2612.44729](http://arxiv.org/abs/2612.44729)|null|
+|**2026-12-28**|**TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting**|Stefan Schulz et.al.|[2612.44502](http://arxiv.org/abs/2612.44502)|null|
+|**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](http://arxiv.org/abs/2612.44019)|null|
+|**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588](http://arxiv.org/abs/2612.43588)|null|
+|**2026-12-26**|**How Small a Change Can We Trust in the Dark? Differential Gaussian Splatting for Deformation Monitoring**|Shaoqiu Lyu et.al.|[2612.42733](http://arxiv.org/abs/2612.42733)|null|
+|**2026-12-26**|**Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields**|Victor Rong et.al.|[2612.42598](http://arxiv.org/abs/2612.42598)|null|
+|**2026-12-26**|**MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression**|Mehrdad Teratani et.al.|[2612.42563](http://arxiv.org/abs/2612.42563)|null|
+|**2026-12-25**|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong et.al.|[2612.42302](http://arxiv.org/abs/2612.42302)|null|
+|**2026-12-25**|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin et.al.|[2612.42191](http://arxiv.org/abs/2612.42191)|null|
+|**2026-12-25**|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús et.al.|[2612.42018](http://arxiv.org/abs/2612.42018)|null|
+|**2026-12-25**|**ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting**|Xu Wang et.al.|[2612.41929](http://arxiv.org/abs/2612.41929)|null|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737](http://arxiv.org/abs/2612.41737)|null|
+|**2026-12-25**|**PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction**|Yixuan Han et.al.|[2612.41679](http://arxiv.org/abs/2612.41679)|null|
+|**2026-12-25**|**GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video**|Guangli Hu et.al.|[2612.41651](http://arxiv.org/abs/2612.41651)|null|
 |**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358](http://arxiv.org/abs/2612.41358)|null|
 |**2026-12-24**|**C $^3$ Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting**|Jiazhen Dong et.al.|[2612.41138](http://arxiv.org/abs/2612.41138)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
@@ -3772,8 +3798,25 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving**|Cheng Chi et.al.|[2612.45081](http://arxiv.org/abs/2612.45081)|null|
+|**2026-12-28**|**Learning to Drive from the Future, Planning Trajectories in One Forward Pass**|Chengrui Dong et.al.|[2612.45006](http://arxiv.org/abs/2612.45006)|null|
+|**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652](http://arxiv.org/abs/2612.44652)|null|
+|**2026-12-27**|**3DPoV: Improving 3D understanding via Patch Ordering on Videos**|Ioana Simion et.al.|[2612.43730](http://arxiv.org/abs/2612.43730)|null|
+|**2026-12-27**|**DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection**|Bin Zhang et.al.|[2612.43249](http://arxiv.org/abs/2612.43249)|null|
+|**2026-12-24**|**ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models**|Yuhao Su et.al.|[2612.43213](http://arxiv.org/abs/2612.43213)|null|
+|**2026-12-26**|**Agentic Iterative Training of Driving Controllers on Imperfect Behaviors**|Yuang Geng et.al.|[2612.42925](http://arxiv.org/abs/2612.42925)|null|
+|**2026-12-26**|**Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving**|Yuang Geng et.al.|[2612.42905](http://arxiv.org/abs/2612.42905)|null|
+|**2026-12-26**|**DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving**|Haipeng Liu et.al.|[2612.42869](http://arxiv.org/abs/2612.42869)|null|
+|**2026-12-26**|**AnchorGen: Consistent 3D Vehicle Asset Generation from Sparse Roadside Observations**|Yunong Mao et.al.|[2612.42853](http://arxiv.org/abs/2612.42853)|null|
+|**2026-12-26**|**Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation**|Wei Liu et.al.|[2612.42813](http://arxiv.org/abs/2612.42813)|null|
+|**2026-12-25**|**UrbanMOT: A Multi-Object Tracking Benchmark in Severely Occluded Multi-Class Environments**|Aulia Rahman et.al.|[2612.42075](http://arxiv.org/abs/2612.42075)|null|
+|**2026-12-25**|**Scaling Physical Intelligence through Verifiable Experience**|Wei Chen et.al.|[2612.41881](http://arxiv.org/abs/2612.41881)|null|
+|**2026-12-25**|**FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving**|Yiming Hu et.al.|[2612.41799](http://arxiv.org/abs/2612.41799)|null|
+|**2026-12-25**|**Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection**|Weikang Gu et.al.|[2612.41717](http://arxiv.org/abs/2612.41717)|null|
+|**2026-12-25**|**SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving**|Yasin Sonmez et.al.|[2612.41626](http://arxiv.org/abs/2612.41626)|null|
+|**2026-12-25**|**Harmfulness-Aware Vehicle-Based Relay for Collaborative Autonomous Driving**|Juntong Liu et.al.|[2612.41616](http://arxiv.org/abs/2612.41616)|null|
 |**2026-12-24**|**Applications of world models in autonomous driving**|Zhengxian Chen et.al.|[2612.40879](http://arxiv.org/abs/2612.40879)|null|
-|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796](http://arxiv.org/abs/2612.40796)|null|
+|**2026-12-25**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796](http://arxiv.org/abs/2612.40796)|null|
 |**2026-12-24**|**Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model**|Jipu Li et.al.|[2612.40652](http://arxiv.org/abs/2612.40652)|null|
 |**2026-12-24**|**Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving**|Xin Li et.al.|[2612.40282](http://arxiv.org/abs/2612.40282)|null|
 |**2026-12-24**|**Mobility General Intelligence: A Conceptual Exploration**|Xingyi He et.al.|[2612.40144](http://arxiv.org/abs/2612.40144)|null|
@@ -6384,8 +6427,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes**|Jiawen Chen et.al.|[2612.44429](http://arxiv.org/abs/2612.44429)|null|
+|**2026-12-27**|**VSMM: VMamba With a Spatial Modulation Module for Facial Action Unit Detection**|Zeda Lu et.al.|[2612.43789](http://arxiv.org/abs/2612.43789)|null|
+|**2026-12-27**|**Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting**|Rafet Sifa et.al.|[2612.43594](http://arxiv.org/abs/2612.43594)|null|
+|**2026-12-26**|**AAR-WaveMamba: An Efficient and Lightweight Animal Activity Recognition Model Based on Wavelet Packet Decomposition and Mamba**|Dongfang Wang et.al.|[2612.42757](http://arxiv.org/abs/2612.42757)|null|
+|**2026-12-26**|**What Does Mamba Forget, and When? Per-Concept Memory Half-Lives in the State of Selective State Space Models**|Nuraj Rimal et.al.|[2612.42536](http://arxiv.org/abs/2612.42536)|null|
+|**2026-12-25**|**DyCoPart: Dynamic Body-Part Coordination for Text-to-Motion Generation**|Xingzu Zhan et.al.|[2612.41969](http://arxiv.org/abs/2612.41969)|null|
 |**2026-12-24**|**Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery**|Artem Vrenev et.al.|[2612.41051](http://arxiv.org/abs/2612.41051)|null|
-|**2026-12-24**|**Bringing Back State to State-Space Models**|Po-Han Chiang et.al.|[2612.41031](http://arxiv.org/abs/2612.41031)|null|
+|**2026-12-27**|**Bringing Back State to State-Space Models**|Po-Han Chiang et.al.|[2612.41031](http://arxiv.org/abs/2612.41031)|null|
 |**2026-12-24**|**SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models**|Apurba Prasad Padhy et.al.|[2612.40980](http://arxiv.org/abs/2612.40980)|null|
 |**2026-12-24**|**Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction**|Pritam Bikram et.al.|[2612.40837](http://arxiv.org/abs/2612.40837)|null|
 |**2026-12-23**|**ConvT3: Structured State Kernels for Convolutional State Space Models**|Jaeyoung Hong et.al.|[2612.38631](http://arxiv.org/abs/2612.38631)|null|
