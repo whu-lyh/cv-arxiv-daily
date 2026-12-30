@@ -2,17 +2,18 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Visual Localization
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Ningwei Bai et.al.|[2612.46574](http://arxiv.org/abs/2612.46574)|null|
 |**2026-12-28**|**MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval**|Yihang Zou et.al.|[2612.45107](http://arxiv.org/abs/2612.45107)|null|
 |**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997](http://arxiv.org/abs/2612.44997)|null|
 |**2026-12-27**|**Rule-Faithful Schema Filling for Subject-Aware Distractor Localization**|Cao-Tri Nguyen et.al.|[2612.43666](http://arxiv.org/abs/2612.43666)|null|
-|**2026-12-23**|**Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia**|Lighton Phiri et.al.|[2612.43206](http://arxiv.org/abs/2612.43206)|null|
+|**2026-12-29**|**Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia**|Lighton Phiri et.al.|[2612.43206](http://arxiv.org/abs/2612.43206)|null|
 |**2026-12-26**|**CARL: Learning Calibratable EEG Representations for Cross-Subject EEG-to-Image Retrieval**|Lukun Wu et.al.|[2612.42712](http://arxiv.org/abs/2612.42712)|null|
 |**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|null|
 |**2026-12-24**|**AGE: Aggregating Generations as Evidence for Composed Image Retrieval**|Yizheng Huang et.al.|[2612.41543](http://arxiv.org/abs/2612.41543)|null|
@@ -1428,6 +1429,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Hidden in the Picture: Can Agents Secretly Communicate Through Images?**|Rohit Saxena et.al.|[2612.46990](http://arxiv.org/abs/2612.46990)|null|
+|**2026-12-29**|**SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing**|Zhenzhong Cao et.al.|[2612.45777](http://arxiv.org/abs/2612.45777)|null|
 |**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Vinayak Gupta et.al.|[2612.45341](http://arxiv.org/abs/2612.45341)|null|
 |**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
 |**2026-12-28**|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Luis Denninger et.al.|[2612.45159](http://arxiv.org/abs/2612.45159)|null|
@@ -3798,6 +3801,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**DriveSys $^2$ : How General-Purpose Agents Share Control with Driving Models**|Zhiliu Liu et.al.|[2612.46665](http://arxiv.org/abs/2612.46665)|null|
+|**2026-12-29**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525](http://arxiv.org/abs/2612.46525)|null|
+|**2026-12-29**|**AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving**|Yihuan Wang et.al.|[2612.46243](http://arxiv.org/abs/2612.46243)|null|
+|**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195](http://arxiv.org/abs/2612.46195)|null|
+|**2026-12-29**|**SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving**|Xiaoyu Li et.al.|[2612.46121](http://arxiv.org/abs/2612.46121)|null|
+|**2026-12-28**|**Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance**|Amol Harsh et.al.|[2612.45474](http://arxiv.org/abs/2612.45474)|null|
 |**2026-12-28**|**ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving**|Cheng Chi et.al.|[2612.45081](http://arxiv.org/abs/2612.45081)|null|
 |**2026-12-28**|**Learning to Drive from the Future, Planning Trajectories in One Forward Pass**|Chengrui Dong et.al.|[2612.45006](http://arxiv.org/abs/2612.45006)|null|
 |**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652](http://arxiv.org/abs/2612.44652)|null|
@@ -6427,6 +6436,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting**|Anubhav Pandey et.al.|[2612.47039](http://arxiv.org/abs/2612.47039)|null|
+|**2026-12-29**|**Orbit: State Tracking with Orthogonal and Triangular State-Space Models**|Dennis Rochau et.al.|[2612.47027](http://arxiv.org/abs/2612.47027)|null|
+|**2026-12-29**|**Hypergraphs for system dynamics, Part I: duality, state-space realisations, and transducers**|Chris Guiver et.al.|[2612.45698](http://arxiv.org/abs/2612.45698)|null|
+|**2026-12-28**|**Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty**|Echo Diyun Lu et.al.|[2612.45630](http://arxiv.org/abs/2612.45630)|null|
 |**2026-12-28**|**CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes**|Jiawen Chen et.al.|[2612.44429](http://arxiv.org/abs/2612.44429)|null|
 |**2026-12-27**|**VSMM: VMamba With a Spatial Modulation Module for Facial Action Unit Detection**|Zeda Lu et.al.|[2612.43789](http://arxiv.org/abs/2612.43789)|null|
 |**2026-12-27**|**Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting**|Rafet Sifa et.al.|[2612.43594](http://arxiv.org/abs/2612.43594)|null|
