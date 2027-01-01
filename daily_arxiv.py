@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import time
 import arxiv
 import yaml
 import logging
@@ -15,6 +16,13 @@ logging.basicConfig(format='[%(asctime)s %(levelname)s] %(message)s',
 github_url = "https://api.github.com/search/repositories"
 arxiv_url = "http://arxiv.org/"
 
+# GitHub token is optional but strongly recommended: several core Actions
+# (ubuntu-latest) share egress IPs and the anonymous Search API allows only
+# 10 requests per minute. With a token the authenticated limit is 30/min.
+GITHUB_API_TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+_last_github_call = 0.0
+GITHUB_MIN_INTERVAL = 2.1  # seconds, keeps calls under the 30/min authenticated limit
+
 def load_config(config_file:str) -> dict:
     '''
     config_file: input config file path
@@ -23,20 +31,21 @@ def load_config(config_file:str) -> dict:
     # make filters pretty
     def pretty_filters(**config) -> dict:
         keywords = dict()
-        EXCAPE = '\"'
-        QUOTA = '' # NO-USE
-        OR = ' OR ' # TODO
+        # Restrict the query to abstract and title. A bare query also matches
+        # comments, journal-ref and category names, which dragged in many
+        # unrelated papers (e.g. EEG-to-image retrieval under "Visual Localization").
+        SEARCH_FIELDS = ("abs", "ti")
+        OR = ' OR '
         def parse_filters(filters:list):
-            ret = ''
-            for idx in range(0,len(filters)):
-                filter = filters[idx]
-                if len(filter.split()) > 1:
-                    ret += (EXCAPE + filter + EXCAPE)
+            parts = []
+            for filt in filters:
+                filt = filt.strip()
+                if len(filt.split()) > 1:
+                    term = ' OR '.join('{}:"{}"'.format(field, filt) for field in SEARCH_FIELDS)
                 else:
-                    ret += (QUOTA + filter + QUOTA)
-                if idx != len(filters) - 1:
-                    ret += OR
-            return ret
+                    term = ' OR '.join('{}:{}'.format(field, filt) for field in SEARCH_FIELDS)
+                parts.append('(' + term + ')')
+            return OR.join(parts)
         for k,v in config['keywords'].items():
             keywords[k] = parse_filters(v['filters'])
         return keywords
@@ -60,7 +69,14 @@ def sort_papers(papers):
     for key in keys:
         output[key] = papers[key]
     return output
-import requests
+
+def _throttle_github(min_interval:float = GITHUB_MIN_INTERVAL):
+    '''keep GitHub search calls under the rate limit instead of getting HTTP 403'''
+    global _last_github_call
+    wait = min_interval - (time.time() - _last_github_call)
+    if wait > 0:
+        time.sleep(wait)
+    _last_github_call = time.time()
 
 def get_code_link(qword:str) -> str:
     """
@@ -77,14 +93,21 @@ def get_code_link(qword:str) -> str:
             "sort": "stars",
             "order": "desc"
         }
-        r = requests.get(github_url, params=params)
+        headers = {"Accept": "application/vnd.github+json"}
+        if GITHUB_API_TOKEN:
+            headers["Authorization"] = f"Bearer {GITHUB_API_TOKEN}"
+        _throttle_github()
+        r = requests.get(github_url, params=params, headers=headers, timeout=20)
+        if r.status_code != 200:
+            logging.warning(f"GitHub search failed for {qword}: HTTP {r.status_code}")
+            return None
         results = r.json()
         code_link = None
         if "total_count" in results and results["total_count"] > 0:
             code_link = results["items"][0]["html_url"]
         return code_link
     except Exception as e:
-        logging.debug(f"GitHub search failed for {qword}: {e}")
+        logging.warning(f"GitHub search failed for {qword}: {e}")
         return None
 
 def get_daily_papers(topic,query="slam", max_results=2, min_publish_date=None):
@@ -92,11 +115,13 @@ def get_daily_papers(topic,query="slam", max_results=2, min_publish_date=None):
     @param topic: str
     @param query: str
     @param min_publish_date: datetime.date or None, only keep papers first submitted on/after this date
+    @param existing_papers: dict, paper_key -> (readme_entry, web_entry) already stored; reused without re-querying GitHub
     @return paper_with_code: dict
     """
     # output
     content = dict()
     content_to_web = dict()
+    existing_papers = existing_papers or {}
     client = arxiv.Client()
     search_query = query
     if min_publish_date is not None:
@@ -136,10 +161,15 @@ def get_daily_papers(topic,query="slam", max_results=2, min_publish_date=None):
             paper_key = paper_id[0:ver_pos]
         paper_url = arxiv_url + 'abs/' + paper_key
 
-        # Try to find code link from GitHub search
-        repo_url = get_code_link(paper_title)
-        if repo_url is None:
-            repo_url = get_code_link(paper_key)
+        # already recorded in a previous run: keep the existing entry, do not
+        # spend GitHub search quota again on the same paper
+        if paper_key in existing_papers:
+            content[paper_key], content_to_web[paper_key] = existing_papers[paper_key]
+            continue
+
+        # Try to find code link from GitHub search; searching by arXiv id only
+        # is far more precise than searching by title and halves the requests
+        repo_url = get_code_link(paper_key)
         
         if repo_url is not None:
             content[paper_key] = "|**{}**|**{}**|{} et.al.|[{}]({})|**[link]({})**|\n".format(
@@ -200,10 +230,8 @@ def update_paper_links(filename):
                 valid_link = False if '|null|' in contents else True
                 if valid_link:
                     continue
-                # Try to find code link from GitHub search
-                repo_url = get_code_link(paper_title)
-                if repo_url is None:
-                    repo_url = get_code_link(paper_id)
+                # Try to find code link from GitHub search (by arXiv id only)
+                repo_url = get_code_link(paper_id)
                 if repo_url is not None:
                     new_cont = contents.replace('|null|',f'|**[link]({repo_url})**|')
                     logging.info(f'ID = {paper_id}, contents = {new_cont}')
@@ -365,6 +393,17 @@ def json_to_md(filename,md_filename,
 
     logging.info(f"{task} finished")
 
+def load_json_dict(filename):
+    '''load a json dict from file, returning {} when the file is missing or empty'''
+    try:
+        with open(filename, 'r') as f:
+            content = f.read()
+    except FileNotFoundError:
+        return {}
+    if not content.strip():
+        return {}
+    return json.loads(content)
+
 def demo(**config):
     # TODO: use config
     data_collector = []
@@ -384,15 +423,23 @@ def demo(**config):
     else:
         min_publish_date = None
 
+    existing_readme = load_json_dict(config['json_readme_path']) if publish_readme else {}
+    existing_web = load_json_dict(config['json_gitpage_path']) if publish_gitpage else {}
+
     b_update = config['update_paper_links']
     logging.info(f'Update Paper Link = {b_update}')
     if config['update_paper_links'] == False:
         logging.info(f"GET daily papers begin")
         for topic, keyword in keywords.items():
             logging.info(f"Keyword: {topic}")
+            existing_papers = {}
+            for pid, entry in existing_readme.get(topic, {}).items():
+                if pid in existing_web.get(topic, {}):
+                    existing_papers[pid] = (entry, existing_web[topic][pid])
             data, data_web = get_daily_papers(topic, query = keyword,
                                             max_results = max_results,
-                                            min_publish_date = min_publish_date)
+                                            min_publish_date = min_publish_date,
+                                            existing_papers = existing_papers)
             data_collector.append(data)
             data_collector_web.append(data_web)
             print("\n")
