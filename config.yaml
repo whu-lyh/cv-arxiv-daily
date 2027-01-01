@@ -6,6 +6,8 @@ show_authors: True
 show_links: True
 show_badge: False
 max_results: 20
+# only record papers first submitted on or after this date (YYYY-MM-DD); set empty to disable
+min_publish_date: "2027-01-01"
 
 publish_readme: True
 publish_gitpage: True

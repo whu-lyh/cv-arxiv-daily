@@ -87,18 +87,24 @@ def get_code_link(qword:str) -> str:
         logging.debug(f"GitHub search failed for {qword}: {e}")
         return None
 
-def get_daily_papers(topic,query="slam", max_results=2):
+def get_daily_papers(topic,query="slam", max_results=2, min_publish_date=None):
     """
     @param topic: str
     @param query: str
+    @param min_publish_date: datetime.date or None, only keep papers first submitted on/after this date
     @return paper_with_code: dict
     """
     # output
     content = dict()
     content_to_web = dict()
     client = arxiv.Client()
+    search_query = query
+    if min_publish_date is not None:
+        # restrict query on arXiv side so max_results only counts papers after the cutoff
+        start = min_publish_date.strftime('%Y%m%d')
+        search_query = f"({query}) AND submittedDate:[{start}0000 TO 209912312359]"
     search = arxiv.Search(
-        query = query,
+        query = search_query,
         max_results = max_results,
         sort_by = arxiv.SortCriterion.SubmittedDate
     )
@@ -115,6 +121,10 @@ def get_daily_papers(topic,query="slam", max_results=2):
         publish_time        = result.published.date()
         update_time         = result.updated.date()
         comments            = result.comment
+
+        if min_publish_date is not None and publish_time < min_publish_date:
+            logging.info(f"Skip old paper {paper_id} published on {publish_time}")
+            continue
 
         logging.info(f"Time = {update_time} title = {paper_title} author = {paper_first_author}")
 
@@ -367,6 +377,13 @@ def demo(**config):
     publish_wechat = config['publish_wechat']
     show_badge = config['show_badge']
 
+    min_publish_date = config.get('min_publish_date')
+    if isinstance(min_publish_date, str) and min_publish_date.strip():
+        min_publish_date = datetime.datetime.strptime(min_publish_date.strip(), '%Y-%m-%d').date()
+        logging.info(f'Only keep papers submitted on/after {min_publish_date}')
+    else:
+        min_publish_date = None
+
     b_update = config['update_paper_links']
     logging.info(f'Update Paper Link = {b_update}')
     if config['update_paper_links'] == False:
@@ -374,7 +391,8 @@ def demo(**config):
         for topic, keyword in keywords.items():
             logging.info(f"Keyword: {topic}")
             data, data_web = get_daily_papers(topic, query = keyword,
-                                            max_results = max_results)
+                                            max_results = max_results,
+                                            min_publish_date = min_publish_date)
             data_collector.append(data)
             data_collector_web.append(data_web)
             print("\n")
