@@ -16,6 +16,11 @@ logging.basicConfig(format='[%(asctime)s %(levelname)s] %(message)s',
 github_url = "https://api.github.com/search/repositories"
 arxiv_url = "http://arxiv.org/"
 
+# rendered pages link to the per-year archives; relative paths work both in the
+# repository (README.md -> archive/2026/) and on GitHub Pages (docs/index.md -> docs/archive/2026/)
+ARCHIVE_LINKS = ("[2026](./archive/2026/) | [2025](./archive/2025/) | "
+                 "[2024 and earlier](./archive/2024-and-earlier/)")
+
 # GitHub token is optional but strongly recommended: several core Actions
 # (ubuntu-latest) share egress IPs and the anonymous Search API allows only
 # 10 requests per minute. With a token the authenticated limit is 30/min.
@@ -327,7 +332,8 @@ def json_to_md(filename,md_filename,
             f.write("> Updated on " + DateNow + "\n")
 
         # TODO: add usage
-        f.write("> Usage instructions: [here](./docs/README.md#usage)\n\n")
+        f.write("> Usage instructions: [here](./docs/README.md#usage)\n")
+        f.write(f"> Archive: {ARCHIVE_LINKS}\n\n")
 
         #Add: table of contents
         if use_tc == True:
